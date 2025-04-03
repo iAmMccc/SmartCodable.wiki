@@ -3,27 +3,6 @@
 </p>
 <h1 align="center">SmartCodable - Ultimate Codable Enhancement for Swift</h1>
 
-<p align="center">
-<a href="https://github.com/intsig171/SmartCodable/actions?query=workflow%3Abuild">
-    <img src="https://img.shields.io/github/actions/workflow/status/intsig171/SmartCodable/build.yml?branch=main&label=build" alt="Build Status">
-  </a>
-<a href="https://github.com/intsig171/SmartCodable/wiki">
-    <img src="https://img.shields.io/badge/Documentation-available-brightgreen.svg" alt="Documentation">
-</a>
-<a href="https://github.com/intsig171/SmartCodable/releases">
-    <img src="https://img.shields.io/github/v/release/intsig171/SmartCodable?color=blue&label=version" alt="Latest Release">
-</a>
-<a href="https://swift.org/package-manager/">
-    <img src="https://img.shields.io/badge/SPM-supported-DE5C43.svg?style=flat" alt="SPM Supported">
-</a>
-<a href="https://swift.org/">
-    <img src="https://img.shields.io/badge/Swift-5.0%2B-orange.svg" alt="Swift 5.0+">
-</a>
-<a href="https://github.com/intsig171/SmartCodable/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/license-MIT-black.svg" alt="MIT License">
-</a>
-</p>
-
 
 
 SmartCodable redefines Swift data parsing by augmenting Apple's native Codable with production-ready resilience and flexibility. Where standard Codable fails on real-world data, SmartCodable delivers bulletproof parsing with minimal boilerplate.
